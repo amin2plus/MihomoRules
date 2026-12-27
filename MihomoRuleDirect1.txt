@@ -24,6 +24,7 @@ PROCESS-NAME,cab.snapp.passenger
 PROCESS-NAME,com.sibche.aspardproject.app
 PROCESS-NAME,com.mobiliha.badesaba
 PROCESS-NAME,fast.dic.dict
+PROCESS-NAME,com.rdnbenet.rdnbenet
 PROCESS-NAME,com.google.android.mosey
 PROCESS-NAME,com.google.android.gms.nearby
 PROCESS-NAME,com.google.android.projection.gearhead
