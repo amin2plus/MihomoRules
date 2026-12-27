@@ -9,8 +9,9 @@ IP-CIDR,10.0.0.0/24
 #DST-PORT,853
 DOMAIN-SUFFIX,amesterida.com
 DOMAIN-SUFFIX,amesterida.net
-DOMAIN-SUFFIX,hezargozar.ir
 DOMAIN-SUFFIX,office.com
+DOMAIN-SUFFIX,office365.com
+DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,microsoft.com
 #DOMAIN,www.cloudflare.com
 PROCESS-NAME-REGEX,^ir\..*
