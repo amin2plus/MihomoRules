@@ -51,7 +51,7 @@ PROCESS-NAME,com.tara360.tara.production
 PROCESS-NAME,com.tosan.dara.sepah
 PROCESS-NAME,fast.dic.dict
 PROCESS-NAME,gold.milli.app
-PROCESS-PROCESS,gov.shahrzad
+PROCESS-NAME,gov.shahrzad
 PROCESS-NAME,mob.banking.android.pasargad
 PROCESS-NAME,net.pajal.nili.hamta
 PROCESS-NAME,nuesoft.mobileToken
