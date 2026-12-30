@@ -21,8 +21,10 @@ PROCESS-NAME,abadis.dic
 PROCESS-NAME,app.rbmain.a
 PROCESS-NAME,cab.snapp.passenger
 PROCESS-NAME,cab.snapp.passenger.play
+PROCESS-NAME,com.adpdigital.mbs.ayande
 PROCESS-NAME,com.aparat
 PROCESS-NAME,com.BrainLadder.Amirza
+PROCESS-NAME,com.BrainLadder.AmirzaGP
 PROCESS-NAME,com.citydi.hplus
 PROCESS-NAME,com.digikala
 PROCESS-NAME,com.digikala.diagon
@@ -32,6 +34,7 @@ PROCESS-NAME,com.ebcom.ewano
 PROCESS-NAME,com.farsitel.bazaar
 PROCESS-NAME,com.filmboxmov.app
 PROCESS-NAME,com.karvant.adabazi
+PROCESS-NAME,com.marakez.app
 PROCESS-NAME,com.mobiliha.badesaba
 PROCESS-NAME,com.mrghooghooli.entertainment.story_voice_2
 PROCESS-NAME,com.mydigipay.app.android
@@ -45,9 +48,11 @@ PROCESS-NAME,com.sanags.a4f3client
 PROCESS-NAME,com.sibche.aspardproject.app
 PROCESS-NAME,com.snapp_box.android
 PROCESS-NAME,com.tara360.tara.production
+PROCESS-NAME,com.tosan.dara.sepah
 PROCESS-NAME,fast.dic.dict
 PROCESS-NAME,gold.milli.app
-PROCESS-NAME,gov.shahrzad
+PROCESS-PROCESS,gov.shahrzad
+PROCESS-NAME,mob.banking.android.pasargad
 PROCESS-NAME,net.pajal.nili.hamta
 PROCESS-NAME,nuesoft.mobileToken
 PROCESS-NAME,org.mizito.enterprise
@@ -58,6 +63,8 @@ PROCESS-NAME,com.google.android.mosey
 PROCESS-NAME,com.google.android.gms.nearby
 PROCESS-NAME,com.google.android.projection.gearhead
 PROCESS-NAME,com.samsung.android.app.sharelive
+PROCESS-NAME,com.samsung.android.aware.service
+PROCESS-NAME,com.samsung.android.mdx.kit
 PROCESS-NAME,com.microsoft.office.outlook
 #windows
 PROCESS-NAME,nearby_share.exe
